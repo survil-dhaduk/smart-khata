@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Smart Khata</title>
+<meta name="description" content="How Smart Khata handles your data: what stays on your phone, what goes to the cloud, AI, ads, and your rights.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="brand" href="index.html"><img src="icon.svg" alt="" width="36" height="36">Smart Khata</a>
+  <nav aria-label="Pages"><ul>
+    <li><a href="privacy.html" aria-current="page">Privacy</a></li>
+    <li><a href="terms.html">Terms</a></li>
+    <li><a href="support.html">Support</a></li>
+    <li><a href="delete-account.html">Delete account</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<h1>Privacy policy</h1>
+<p class="meta">Last updated: 20 December 2026 · Also in <a href="hi/privacy.html" hreflang="hi" lang="hi">हिन्दी</a> and <a href="gu/privacy.html" hreflang="gu" lang="gu">ગુજરાતી</a>. If the translations differ, this English version decides.</p>
+
+<p>Smart Khata is a personal expense tracker for Android and iPhone. It is run by Survil Dhaduk, Surat, Gujarat 394101, India ("we", "us"). This page explains which data the app handles, why, where it goes, how long it is kept and what you can do about it. Contact: <a href="mailto:dhaduksurvil@gmail.com">dhaduksurvil@gmail.com</a>.</p>
+
+<div class="note"><strong>In short:</strong> your entries are saved on your phone first. They go to the cloud only if you sign in. We never sell your data and never use your entries, amounts, notes or names for ads. AI features send only what they need, after you agree. Crash and usage reports are off unless you switch them on. You can export all your entries for free and delete your account at any time.</div>
+
+<h2>1. Without an account (guest)</h2>
+<p>You can use Smart Khata without signing in. Then your wallets, entries, categories, budgets, receipt photos, settings and app PIN are stored only in the app's private storage on your phone. We do not receive them.</p>
+<ul>
+  <li>The app keeps your records out of phone backups (Android backup, and iCloud or computer backups on iPhone), so they are not part of those backups.</li>
+  <li>If you lose or reset the phone or uninstall the app, your records are gone. Export your entries regularly (Settings › Export records › All my records) or sign in to keep a copy in the cloud.</li>
+  <li>Even as a guest, ads on the free plan load from Google (section 6), and crash and usage reports are sent if you switch them on (section 7).</li>
+</ul>
+
+<h2>2. With an account</h2>
+<p>You can sign in with Google or with an email address and password, and on iPhone also with Apple. Signing in lets you back up your records and use them on more than one phone.</p>
+<h3>What we receive</h3>
+<div class="table-wrap"><table>
+<thead><tr><th>Data</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Sign-in data: your email address, the name your Google or Apple account gives (if any), an account ID; for email sign-in a password, which only Firebase Authentication handles and we cannot see</td><td>To create your account, sign you in and keep your data apart from everyone else's</td></tr>
+<tr><td>Your records: wallets, categories, entries (amount, currency, date, category, note, payee), budgets, and the settings that sync (name, country, currency, language, time zone, theme)</td><td>Backup and sync between your phones</td></tr>
+<tr><td>Receipt photos you attach to entries. The app removes location and other photo data before uploading</td><td>Backup and sync; reading a receipt with AI (section 4)</td></tr>
+<tr><td>Subscription record: the store, product, status and end date of a Pro purchase, and the store's proof of purchase</td><td>To check a purchase and turn Pro on (section 8)</td></tr>
+<tr><td>How many AI uses you have used this period</td><td>To apply the monthly allowance</td></tr>
+<tr><td>Technical data: your IP address and device type when the app talks to our server, the app version, and a check from Google Play Integrity or Apple App Attest that the request comes from the real app</td><td>Security, abuse prevention and limits on requests</td></tr>
+<tr><td>An installation ID (Firebase installation ID), which Firebase Remote Config uses to send this app its settings, such as whether AI is switched on</td><td>App functionality</td></tr>
+</tbody>
+</table></div>
+
+<h3>Where it is stored</h3>
+<p>We use Google Firebase. Our database, file storage and server functions run in Google Cloud's Mumbai region (asia-south1), India. Firebase Authentication is a global Google service and may process sign-in data outside India. Data travels encrypted (HTTPS) and Google encrypts it where it is stored. It is not end-to-end encrypted: our server can read it, which sync and AI need. Every record is tied to your account ID, and the security rules let only you read your own data.</p>
+
+<h2>3. What stays on your phone</h2>
+<p>Even with an account, the phone keeps the full working copy of your records, so the app works offline. Your app PIN, fingerprint or face unlock, reminders and notification settings, and your choice about crash reports stay on the phone. Reminders are created by the phone itself; we send no push messages.</p>
+
+<h2>4. AI features</h2>
+<p>Voice entry, receipt scanning and insights use AI. They need an account and ask for your agreement before the first use. You can withdraw it at any time in Settings › Privacy; you can always type entries yourself.</p>
+<ul>
+  <li><strong>Voice:</strong> your phone's own speech service (Google on Android, Apple on iPhone) turns your voice into text; their terms apply to that step. The app does not record or keep audio. Only the text goes to our server.</li>
+  <li><strong>Receipts:</strong> the photo you take or choose is uploaded to your account's storage and read from there. If you do not attach it to the entry, the app deletes it again; if that cannot happen at once, the app retries, and at the latest it is deleted with your account.</li>
+  <li><strong>Insights:</strong> totals for a period, with the names of your categories and budgets. Never your notes, payees or single entries.</li>
+</ul>
+<p>Our server sends this to Google's Gemini AI service and returns a draft. Nothing is saved to your khata until you check the draft and tap Save. We do not store the text you said, the AI's answer or the insights on our server; we only count the use. We use Google's paid Gemini service. Under its terms Google does not use this content to improve its products, but keeps it for a limited time to detect abuse and meet legal duties. Google may process it outside India.</p>
+<p>AI can make mistakes. Always check amounts, dates and categories before saving.</p>
+
+<h2>5. What we never do</h2>
+<ul>
+  <li>We do not sell your data or share it with data brokers.</li>
+  <li>We never use your entries, amounts, notes, payees, category names or account for ads.</li>
+  <li>We do not read your contacts, messages, SMS, bank accounts or location.</li>
+</ul>
+
+<h2>6. Ads (free plan only)</h2>
+<p>The free plan shows one ad card on the Home and Insights pages, from Google AdMob. When your AI uses for the month are used up you can choose to watch a video ad to get one more; a random code that says nothing about you then goes through Google to confirm it. Smart Khata Pro shows no ads.</p>
+<ul>
+  <li>Ads are <strong>not personalised</strong>. The app does not let the ad SDK read your device's advertising ID.</li>
+  <li>To show an ad, Google receives technical data such as your IP address (which can show your rough location), device and app information, an app-specific identifier, and your taps on the ad. Google uses it to deliver ads, measure them and prevent fraud, under its own <a href="https://policies.google.com/privacy">privacy policy</a>. Google never receives your entries, amounts, categories or account from us.</li>
+  <li>Where the law requires it (for example in Europe), Google's consent form appears first. You can change that choice in Settings › Privacy › Ad consent choices.</li>
+</ul>
+
+<h2>7. Crash and usage reports (off by default)</h2>
+<p>These reports are <strong>off</strong> until you switch them on in Settings › Privacy. When on, the app sends to Google Firebase Crashlytics and Google Analytics for Firebase:</p>
+<ul>
+  <li>the type and place of a crash, with technical details such as phone model and system version;</li>
+  <li>which features you use, for example that an entry or a budget was created, without amounts or text.</li>
+</ul>
+<p>The app puts no amounts, notes, payees, names or email in these reports and gives Analytics no advertising ID. A crash outside the app's own code can carry a technical error text, which the app does not check. Switching reports off stops them and deletes reports not yet sent.</p>
+
+<h2>8. Purchases</h2>
+<p>Smart Khata Pro is sold as a subscription through Google Play or the Apple App Store. They handle payment; we never see your card or bank details. The app gives the store a code made from your account ID (not your email), so that a purchase stays with your account. We receive the store's proof of purchase, check it with the store and keep the subscription record listed in section 2. The stores tell our server about renewals, cancellations and refunds.</p>
+
+<h2>9. How long we keep data</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Data</th><th>Kept</th></tr></thead>
+<tbody>
+<tr><td>Your account and records in the cloud</td><td>Until you delete them or your account. We do not delete accounts for being inactive.</td></tr>
+<tr><td>A deleted entry or photo</td><td>The photo file is deleted. The entry's amount, note and other details are removed from the cloud; a short record that it was deleted (no amounts or text) is kept so your other phones remove it too, until you delete your account. Technical confirmations of your sync changes (not your receipt photos) are kept for about 180 days.</td></tr>
+<tr><td>AI requests</td><td>The text, photo reading and answers are not stored. A record of the use (feature and time, no content) is kept for about 60 days to prevent double charging.</td></tr>
+<tr><td>Rewarded-ad confirmations</td><td>About 60 days, to prevent a reward being counted twice</td></tr>
+<tr><td>Server logs</td><td>Contain your account ID, IP address, device type and technical results, never amounts, notes, names or AI content. Kept by Google Cloud Logging for about 30 days.</td></tr>
+<tr><td>Crash reports (only if switched on)</td><td>90 days, by Firebase Crashlytics</td></tr>
+<tr><td>Usage reports (only if switched on)</td><td>2 months, by Google Analytics</td></tr>
+<tr><td>After you delete your account</td><td>Your account and records are deleted. Server logs expire after about 30 days. A record that the deletion happened (account ID, dates, status; no financial data) is kept for about 30 days, so you can check its status. Crash and usage reports are not linked to your account and expire as above.</td></tr>
+<tr><td>On your phone</td><td>Until you delete it, log out (the account's data is removed from that phone), or uninstall the app</td></tr>
+</tbody>
+</table></div>
+<p>Google, Apple and the app stores keep their own records (for example purchase history) under their own policies.</p>
+
+<h2>10. Deleting your data</h2>
+<p>In the app: Settings › your profile (at the top) › Delete account. The server starts deleting at once and retries until it has finished; it takes at most 30 days. Details, and how to ask without the app: <a href="delete-account.html">Delete your account</a>. Deleting the account does not cancel a subscription; cancel it in Google Play or the App Store.</p>
+
+<h2>11. Export</h2>
+<p>Everyone, with or without an account and on every plan, can export all of their own entries as a CSV file for free: Settings › Export records › All my records.</p>
+
+<h2>12. Your rights</h2>
+<p>Under India's Digital Personal Data Protection Act, 2023 you may:</p>
+<ul>
+  <li>ask what personal data we process and with whom it is shared;</li>
+  <li>correct or complete it (most of it you can edit in the app yourself);</li>
+  <li>have it erased (delete your account);</li>
+  <li>withdraw consent, for example for AI or crash reports, in Settings › Privacy, without affecting what was done before;</li>
+  <li>nominate a person to exercise these rights if you die or cannot do so yourself;</li>
+  <li>raise a grievance with us, and if you are not satisfied, complain to the Data Protection Board of India.</li>
+</ul>
+<p>Write to <a href="mailto:dhaduksurvil@gmail.com">dhaduksurvil@gmail.com</a> from the email address of your account. If you used Apple's "Hide My Email", write from any address and tell us the address Apple created for Smart Khata. We may ask you to confirm the account is yours. We answer within 30 days. People outside India may have similar rights under their own laws; write to us in the same way.</p>
+
+<h2>13. Security</h2>
+<p>Data travels encrypted. Our server checks every request for your sign-in and for the real app, and each person can reach only their own data. You can lock the app with a PIN or your fingerprint or face. Records on the phone are protected by the phone's own encryption; anyone who can unlock your phone and bypass the app can read them, so keep your phone locked. No system is perfectly secure; if a breach affects you, we will tell you and the authorities as the law requires.</p>
+
+<h2>14. Children</h2>
+<p>Smart Khata is meant for adults (18 and over) and is not directed at children. We do not knowingly collect data from children. If you believe a child has created an account, write to us and we will delete it.</p>
+
+<h2>15. Services we use</h2>
+<ul>
+  <li>Google Firebase (sign-in, database, file storage, server functions, App Check, Remote Config, Crashlytics, Analytics)</li>
+  <li>Google Gemini (AI, through our server)</li>
+  <li>Google AdMob (ads on the free plan)</li>
+  <li>Google Play and the Apple App Store (purchases), Google and Apple sign-in, and the phone's speech service</li>
+</ul>
+<p>They process data for us or under their own terms as described above. Some of them may process data outside India.</p>
+
+<h2>16. Changes</h2>
+<p>If we change this policy we update the date at the top. If a change matters for how your data is used, we tell you in the app before it applies.</p>
+
+<h2>17. Contact</h2>
+<p>Survil Dhaduk (Smart Khata), Surat, Gujarat 394101, India · <a href="mailto:dhaduksurvil@gmail.com">dhaduksurvil@gmail.com</a>. This is also the contact for grievances.</p>
+</main>
+<footer>
+  <p>© 2026 Smart Khata, run by Survil Dhaduk · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a> · <a href="delete-account.html">Delete account</a></p>
+</footer>
+</body>
+</html>
