@@ -21,7 +21,7 @@
 </header>
 <main id="main">
 <h1>Delete your Smart Khata account</h1>
-<p class="meta">Smart Khata, run by Survil Dhaduk · Last updated: 20 December 2026 · Also in <a href="hi/delete-account.html" hreflang="hi" lang="hi">हिन्दी</a> and <a href="gu/delete-account.html" hreflang="gu" lang="gu">ગુજરાતી</a>. If the translations differ, this English version decides.</p>
+<p class="meta">Smart Khata, run by Survil Dhaduk · Last updated: 21 December 2026 · Also in <a href="hi/delete-account.html" hreflang="hi" lang="hi">हिन्दी</a> and <a href="gu/delete-account.html" hreflang="gu" lang="gu">ગુજરાતી</a>. If the translations differ, this English version decides.</p>
 
 <p>You can delete your account and its data at any time, for free. Before you do, you can export all your entries as a CSV file (Settings › Export records › All my records). Deleting cannot be undone.</p>
 
@@ -45,7 +45,7 @@
 <ul>
   <li>Your sign-in account (email address, name, account ID) and every session</li>
   <li>Your profile and settings, wallets, categories, entries, budgets and receipt photos</li>
-  <li>Your sync history, AI usage records, rewarded-ad records and subscription record (so a running subscription can be restored to a new account)</li>
+  <li>Your sync history, AI usage records, rewarded-ad records and subscription record. Of a subscription that still runs, only a mark without your account stays, so that it can be restored to a new account (see below)</li>
   <li>The data on the phone where you delete the account</li>
 </ul>
 
@@ -58,12 +58,15 @@
 <tr><td>Crash reports and usage reports, if you switched them on. They are not linked to your account.</td><td>Crash reports 90 days (Firebase Crashlytics), usage reports 2 months (Google Analytics)</td></tr>
 <tr><td>A copy on another phone where you are still signed in</td><td>Until you log out there or uninstall the app. It can no longer sync.</td></tr>
 <tr><td>Files you exported yourself</td><td>Wherever you saved them; we cannot reach them</td></tr>
+<tr><td>For a subscription that still runs or may still renew: a coded fingerprint of the store's proof of purchase (not the proof itself), a mark that it was released, and the date until which it is kept. No account ID, email, name or amount.</td><td>Until the paid period ends, plus up to 90 days in which the store may still collect a renewal; then it is deleted automatically. It is deleted earlier when the subscription is refunded or a new account takes it over.</td></tr>
+<tr><td>Backups of the cloud database, which let us repair it after a fault</td><td>Up to 7 days after the deletion is completed; then they are overwritten. We do not restore a deleted account from them. Deleted receipt photos also stay recoverable in our cloud storage for up to 7 days; then they are removed for good.</td></tr>
 <tr><td>Purchase history at Google Play or the App Store</td><td>Under Google's or Apple's own policies</td></tr>
 </tbody>
 </table></div>
 
 <h2>Subscriptions</h2>
 <p>Deleting your account does <strong>not</strong> cancel a Smart Khata Pro subscription. Cancel it in <a href="https://play.google.com/store/account/subscriptions">Google Play</a> or in the <a href="https://apps.apple.com/account/subscriptions">App Store</a>, or the store keeps charging you.</p>
+<p>If you keep the subscription, you can move it to a new Smart Khata account: sign in to the new account on a phone with the same Google or Apple account that bought it, open Smart Khata Pro and tap <strong>Restore purchase</strong>. The first new account that restores it gets it, and from then on it belongs to that account. This works while the subscription runs. If a payment is due, it works again once the store has collected it.</p>
 
 <h2>Only some data</h2>
 <p>You can delete single entries, wallets, categories, budgets and receipt photos in the app at any time. The photo file is deleted, and the amount, note and other details of a deleted entry are removed from the cloud; a short record that it was deleted, without amounts or text, stays until you delete your account, so your other phones remove it too. To stop AI or crash reports, switch them off in Settings › Privacy. To have other data removed, write to us at the address above.</p>
